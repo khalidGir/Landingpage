@@ -27,8 +27,8 @@
       <li><a href="#pricing">Pricing</a></li>
     </ul>
     <div class="nav-cta">
-      <a href="#contact" class="btn btn-ghost" id="nav-contact-ghost">Contact Us</a>
-      <a href="#contact" class="btn btn-primary" id="nav-get-started"><span>Get Started</span></a>
+      <a href="#contact" class="btn btn-outline" id="nav-contact-ghost" style="padding:10px 20px; font-size:14px;">Contact</a>
+      <a href="#contact" class="btn btn-amber" id="nav-get-started" style="padding:10px 20px; font-size:14px;">Get Started <span class="arrow">→</span></a>
     </div>
     <button class="hamburger" id="hamburger" aria-label="Menu">
       <span></span><span></span><span></span>
@@ -43,40 +43,45 @@
   <a href="#process" class="mobile-link">Process</a>
   <a href="#testimonials" class="mobile-link">Clients</a>
   <a href="#pricing" class="mobile-link">Pricing</a>
-  <a href="#contact" class="btn btn-primary" style="margin-top:16px"><span>Get Started</span></a>
+  <div style="height:16px;"></div>
+  <a href="#contact" class="btn btn-amber" style="margin-top:8px">Get Started →</a>
 </div>
 
 <!-- ============ HERO ============ -->
 <section id="hero">
   <div class="hero-bg"></div>
+  <div class="hero-shape"></div>
   <canvas id="particles-canvas"></canvas>
   <div class="container">
-    <div class="hero-content">
-      <div class="badge">✦ Trusted by 200+ Businesses Worldwide</div>
-      <h1>We Build <span class="gradient-text">Exceptional</span><br/>Software That Scales</h1>
-      <p>From sleek web apps to enterprise AI platforms, NexaSoft turns your boldest ideas into polished, production-ready software — fast, beautiful, and built to last.</p>
+    <div class="hero-content reveal">
+      <div class="hero-eyebrow">Trusted by 200+ Businesses Worldwide</div>
+      <h1>
+        We Build<br/>
+        <span class="word-highlight">
+          <span class="gradient-text" id="hero-typewriter">Exceptional</span>
+        </span><br/>
+        Software
+      </h1>
+      <p>From polished web apps to enterprise AI platforms, NexaSoft turns your boldest ideas into production-ready software — fast, beautiful, and built to last.</p>
       <div class="hero-cta">
-        <a href="#contact" class="btn btn-primary" id="hero-start-project"><span>Start Your Project</span> <span>→</span></a>
-        <a href="#services" class="btn btn-ghost" id="hero-explore-services">Explore Services</a>
+        <a href="#contact" class="btn btn-amber" id="hero-start-project">Start Your Project <span class="arrow">→</span></a>
+        <a href="#services" class="btn btn-outline" id="hero-explore-services">Explore Services</a>
       </div>
       <div class="hero-stats">
         <div class="hero-stat">
-          <div class="hero-stat-number" id="hero-count-1">200+</div>
+          <div class="hero-stat-number">200<span class="amber">+</span></div>
           <div class="hero-stat-label">Projects Delivered</div>
         </div>
-        <div class="hero-divider"></div>
         <div class="hero-stat">
-          <div class="hero-stat-number">98%</div>
+          <div class="hero-stat-number">98<span class="amber">%</span></div>
           <div class="hero-stat-label">Client Satisfaction</div>
         </div>
-        <div class="hero-divider"></div>
         <div class="hero-stat">
-          <div class="hero-stat-number">8+</div>
+          <div class="hero-stat-number">8<span class="amber">+</span></div>
           <div class="hero-stat-label">Years of Experience</div>
         </div>
-        <div class="hero-divider"></div>
         <div class="hero-stat">
-          <div class="hero-stat-number">35+</div>
+          <div class="hero-stat-number">35<span class="amber">+</span></div>
           <div class="hero-stat-label">Expert Engineers</div>
         </div>
       </div>
@@ -99,7 +104,7 @@
     <div class="marquee-item"><span class="marquee-icon">🟣</span> Next.js</div>
     <div class="marquee-item"><span class="marquee-icon">🔐</span> Kubernetes</div>
     <div class="marquee-item"><span class="marquee-icon">🌐</span> GraphQL</div>
-    <!-- duplicate for seamless loop -->
+    <!-- duplicate -->
     <div class="marquee-item"><span class="marquee-icon">⚛️</span> React</div>
     <div class="marquee-item"><span class="marquee-icon">🟢</span> Node.js</div>
     <div class="marquee-item"><span class="marquee-icon">☁️</span> AWS</div>
@@ -118,10 +123,10 @@
 <!-- ============ SERVICES ============ -->
 <section id="services" class="section-pad">
   <div class="container">
-    <div class="section-header reveal">
-      <div class="badge">Our Services</div>
-      <h2>Everything Your Business<br/><span class="gradient-text">Needs to Grow</span></h2>
-      <p>A complete suite of software services crafted to accelerate growth, streamline operations, and delight your customers.</p>
+    <div class="section-header center reveal">
+      <div class="section-label">Our Services</div>
+      <h2 class="section-title">Everything Your Business Needs<br/><span class="highlight">to Grow</span></h2>
+      <p class="section-desc">A complete suite of software services crafted to accelerate growth, streamline operations, and delight your customers.</p>
     </div>
     <div class="services-grid">
 
@@ -140,7 +145,7 @@
       <div class="service-card reveal reveal-delay-2" id="service-mobile">
         <div class="service-icon">📱</div>
         <h3>Mobile App Development</h3>
-        <p>Native & cross-platform mobile apps for iOS and Android that users love. Built with React Native and Flutter for blazing-fast performance & stunning design.</p>
+        <p>Native &amp; cross-platform mobile apps for iOS and Android that users love. Built with React Native and Flutter for blazing-fast performance &amp; stunning design.</p>
         <div class="service-tags">
           <span class="service-tag">iOS</span>
           <span class="service-tag">Android</span>
@@ -151,7 +156,7 @@
 
       <div class="service-card reveal reveal-delay-3" id="service-ai">
         <div class="service-icon">🤖</div>
-        <h3>AI & Machine Learning</h3>
+        <h3>AI &amp; Machine Learning</h3>
         <p>Custom AI models, chatbots, recommendation engines, and intelligent automation that give your business a genuine competitive edge powered by cutting-edge ML.</p>
         <div class="service-tags">
           <span class="service-tag">OpenAI</span>
@@ -208,7 +213,7 @@
 
       <div class="service-card reveal reveal-delay-3" id="service-consulting">
         <div class="service-icon">📊</div>
-        <h3>IT Consulting & Strategy</h3>
+        <h3>IT Consulting &amp; Strategy</h3>
         <p>Navigate your digital transformation with expert guidance. We help you choose the right technology stack, architecture, and roadmap to meet your business goals.</p>
         <div class="service-tags">
           <span class="service-tag">CTO as a Service</span>
@@ -248,50 +253,51 @@
   <div class="container">
     <div class="about-grid">
       <div class="about-visual reveal">
-        <div class="about-glow-card">
-          <div class="about-glow-orb"></div>
-          <div class="about-glow-orb2"></div>
-          <div class="badge" style="margin-bottom:24px">Why Choose NexaSoft</div>
-          <div class="features-list">
-            <div class="feature-item">
-              <div class="feature-check">🚀</div>
-              <div>
-                <h4>Blazing Fast Delivery</h4>
-                <p>Our agile sprints and battle-tested processes mean you go from idea to launch up to 3× faster than traditional agencies.</p>
+        <div class="about-card-stack">
+          <div class="about-card-back"></div>
+          <div class="about-card-main">
+            <div class="about-text-badge">Why Choose NexaSoft</div>
+            <div class="features-list">
+              <div class="feature-item">
+                <div class="feature-icon">🚀</div>
+                <div>
+                  <h4>Blazing Fast Delivery</h4>
+                  <p>Our agile sprints and battle-tested processes mean you go from idea to launch up to 3× faster than traditional agencies.</p>
+                </div>
               </div>
-            </div>
-            <div class="feature-item">
-              <div class="feature-check">💎</div>
-              <div>
-                <h4>Premium Code Quality</h4>
-                <p>Every line of code is reviewed, tested, and built to industry standards. We write software that never breaks at 3 AM.</p>
+              <div class="feature-item">
+                <div class="feature-icon">💎</div>
+                <div>
+                  <h4>Premium Code Quality</h4>
+                  <p>Every line of code is reviewed, tested, and built to industry standards. We write software that never breaks at 3 AM.</p>
+                </div>
               </div>
-            </div>
-            <div class="feature-item">
-              <div class="feature-check">🤝</div>
-              <div>
-                <h4>Transparent Partnership</h4>
-                <p>Real-time updates, open communication, and a dedicated project manager ensure you're always in the loop.</p>
+              <div class="feature-item">
+                <div class="feature-icon">🤝</div>
+                <div>
+                  <h4>Transparent Partnership</h4>
+                  <p>Real-time updates, open communication, and a dedicated project manager ensure you're always in the loop.</p>
+                </div>
               </div>
-            </div>
-            <div class="feature-item">
-              <div class="feature-check">📈</div>
-              <div>
-                <h4>Scalable Architecture</h4>
-                <p>We future-proof your product from day one, so your infrastructure grows as seamlessly as your business does.</p>
+              <div class="feature-item">
+                <div class="feature-icon">📈</div>
+                <div>
+                  <h4>Scalable Architecture</h4>
+                  <p>We future-proof your product from day one, so your infrastructure grows as seamlessly as your business does.</p>
+                </div>
               </div>
             </div>
           </div>
         </div>
       </div>
       <div class="about-text reveal reveal-delay-3">
-        <div class="badge">About NexaSoft</div>
-        <h2>A Company Built on <span class="gradient-text">Bold Ideas</span> & Solid Engineering</h2>
+        <div class="about-text-badge">About NexaSoft</div>
+        <h2 class="section-title">A Company Built on <span class="highlight">Bold Ideas</span> &amp; Solid Engineering</h2>
         <p>Founded by a team of engineers, designers, and product veterans, NexaSoft has spent over 8 years helping startups, SMBs, and Fortune 500 companies turn complex challenges into elegant digital solutions.</p>
         <p>We believe great software is more than code — it's a craft. Every project we take on is a commitment to excellence, speed, and outcomes that move the needle for your business.</p>
-        <div style="display:flex; gap:16px; flex-wrap:wrap; margin-top:8px;">
-          <a href="#contact" class="btn btn-primary" id="about-cta"><span>Work With Us</span></a>
-          <a href="#process" class="btn btn-ghost" id="about-process">Our Process</a>
+        <div class="about-ctas">
+          <a href="#contact" class="btn btn-amber" id="about-cta">Work With Us <span class="arrow">→</span></a>
+          <a href="#process" class="btn btn-outline" id="about-process">Our Process</a>
         </div>
       </div>
     </div>
@@ -299,32 +305,36 @@
 </section>
 
 <!-- ============ PROCESS ============ -->
-<section id="process" class="section-pad" style="background: var(--bg-surface);">
+<section id="process" class="section-pad">
   <div class="container">
-    <div class="section-header reveal">
-      <div class="badge">How We Work</div>
-      <h2>Our <span class="gradient-text">Battle-Tested</span> Process</h2>
-      <p>A clear, collaborative process designed to deliver exceptional results on time and on budget — every single time.</p>
+    <div class="section-header center reveal">
+      <div class="section-label">How We Work</div>
+      <h2 class="section-title">Our <span class="highlight">Battle-Tested</span> Process</h2>
+      <p class="section-desc">A clear, collaborative process designed to deliver exceptional results on time and on budget — every single time.</p>
     </div>
     <div class="process-steps">
       <div class="process-step reveal reveal-delay-1" id="process-step-1">
-        <div class="process-num">01</div>
-        <h3>Discover & Define</h3>
+        <span class="process-num">Step 01</span>
+        <div class="process-step-icon">🔍</div>
+        <h3>Discover &amp; Define</h3>
         <p>We deep-dive into your business, goals, and users — crafting a crystal-clear project roadmap and tailor-made technical strategy.</p>
       </div>
       <div class="process-step reveal reveal-delay-2" id="process-step-2">
-        <div class="process-num">02</div>
-        <h3>Design & Prototype</h3>
+        <span class="process-num">Step 02</span>
+        <div class="process-step-icon">✏️</div>
+        <h3>Design &amp; Prototype</h3>
         <p>Our designers create pixel-perfect wireframes and interactive prototypes that you can click through and validate before a single line of code is written.</p>
       </div>
       <div class="process-step reveal reveal-delay-3" id="process-step-3">
-        <div class="process-num">03</div>
-        <h3>Build & Test</h3>
+        <span class="process-num">Step 03</span>
+        <div class="process-step-icon">⚙️</div>
+        <h3>Build &amp; Test</h3>
         <p>Our engineers build in 2-week agile sprints with rigorous QA testing, code reviews, and CI/CD pipelines to guarantee quality at every step.</p>
       </div>
       <div class="process-step reveal reveal-delay-4" id="process-step-4">
-        <div class="process-num">04</div>
-        <h3>Launch & Scale</h3>
+        <span class="process-num">Step 04</span>
+        <div class="process-step-icon">🚀</div>
+        <h3>Launch &amp; Scale</h3>
         <p>We deploy, monitor, and optimise your product post-launch — and remain your long-term technology partner as you grow.</p>
       </div>
     </div>
@@ -334,19 +344,18 @@
 <!-- ============ TESTIMONIALS ============ -->
 <section id="testimonials" class="section-pad">
   <div class="container">
-    <div class="section-header reveal">
-      <div class="badge">Client Stories</div>
-      <h2>What Our Clients <span class="gradient-text">Say About Us</span></h2>
-      <p>Don't take our word for it — here's what the people we've worked with have to say.</p>
+    <div class="section-header center reveal">
+      <div class="section-label">Client Stories</div>
+      <h2 class="section-title">What Our Clients <span class="highlight">Say About Us</span></h2>
+      <p class="section-desc">Don't take our word for it — here's what the people we've worked with have to say.</p>
     </div>
     <div class="testimonials-grid">
 
       <div class="testimonial-card reveal reveal-delay-1" id="testimonial-1">
-        <div class="tc-stars">★★★★★</div>
-        <div class="tc-quote">"</div>
+        <div class="tc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
         <p class="tc-text">NexaSoft rebuilt our entire e-commerce platform in 10 weeks. Revenue jumped 40% in the first quarter post-launch. Incredible team, clean code, and they genuinely care about your success.</p>
         <div class="tc-author">
-          <div class="tc-avatar">SJ</div>
+          <div class="tc-avatar" style="background:linear-gradient(135deg,#0A1628,#1E3050)">SJ</div>
           <div>
             <div class="tc-name">Sarah Johnson</div>
             <div class="tc-role">CEO, BrightStore Retail</div>
@@ -355,11 +364,10 @@
       </div>
 
       <div class="testimonial-card reveal reveal-delay-2" id="testimonial-2">
-        <div class="tc-stars">★★★★★</div>
-        <div class="tc-quote">"</div>
+        <div class="tc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
         <p class="tc-text">Our AI-powered analytics dashboard went from concept to production in under 3 months. The team's expertise in machine learning and their communication style made this a 10/10 experience.</p>
         <div class="tc-author">
-          <div class="tc-avatar" style="background: linear-gradient(135deg, #22D3A0, #4F8EF7)">MA</div>
+          <div class="tc-avatar" style="background:linear-gradient(135deg,#0D9488,#0A1628)">MA</div>
           <div>
             <div class="tc-name">Michael Adeyemi</div>
             <div class="tc-role">CTO, DataSphere Analytics</div>
@@ -368,11 +376,10 @@
       </div>
 
       <div class="testimonial-card reveal reveal-delay-3" id="testimonial-3">
-        <div class="tc-stars">★★★★★</div>
-        <div class="tc-quote">"</div>
+        <div class="tc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
         <p class="tc-text">We hired NexaSoft for a mobile app and ended up bringing them on as our permanent tech partner. They feel like part of our in-house team — proactive, honest, and truly world-class.</p>
         <div class="tc-author">
-          <div class="tc-avatar" style="background: linear-gradient(135deg, #FFB547, #A259FF)">LW</div>
+          <div class="tc-avatar" style="background:linear-gradient(135deg,#F59E0B,#D97706)">LW</div>
           <div>
             <div class="tc-name">Laura Wu</div>
             <div class="tc-role">Founder, HealthTrack App</div>
@@ -381,11 +388,10 @@
       </div>
 
       <div class="testimonial-card reveal reveal-delay-4" id="testimonial-4">
-        <div class="tc-stars">★★★★★</div>
-        <div class="tc-quote">"</div>
+        <div class="tc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
         <p class="tc-text">The cloud migration was seamless. Zero downtime, 60% cost reduction, and our platform now handles 5× the traffic. NexaSoft delivered exactly what they promised — and then some.</p>
         <div class="tc-author">
-          <div class="tc-avatar" style="background: linear-gradient(135deg, #A259FF, #22D3A0)">RK</div>
+          <div class="tc-avatar" style="background:linear-gradient(135deg,#1E3050,#0D9488)">RK</div>
           <div>
             <div class="tc-name">Ravi Kumar</div>
             <div class="tc-role">VP Engineering, FinWave</div>
@@ -394,11 +400,10 @@
       </div>
 
       <div class="testimonial-card reveal reveal-delay-5" id="testimonial-5">
-        <div class="tc-stars">★★★★★</div>
-        <div class="tc-quote">"</div>
+        <div class="tc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
         <p class="tc-text">From UI/UX design to full-stack development, NexaSoft handled everything with professionalism and creativity. Our NPS score improved by 35 points within 2 months of the new design going live.</p>
         <div class="tc-author">
-          <div class="tc-avatar" style="background: linear-gradient(135deg, #4F8EF7, #FFB547)">CM</div>
+          <div class="tc-avatar" style="background:linear-gradient(135deg,#F59E0B,#0D9488)">CM</div>
           <div>
             <div class="tc-name">Clara Mensah</div>
             <div class="tc-role">Product Lead, EduPath</div>
@@ -407,11 +412,10 @@
       </div>
 
       <div class="testimonial-card reveal reveal-delay-6" id="testimonial-6">
-        <div class="tc-stars">★★★★★</div>
-        <div class="tc-quote">"</div>
+        <div class="tc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
         <p class="tc-text">The cybersecurity audit uncovered vulnerabilities we didn't know existed. Their remediation plan was clear, actionable, and our infrastructure has been rock-solid ever since. Worth every penny.</p>
         <div class="tc-author">
-          <div class="tc-avatar" style="background: linear-gradient(135deg, #22D3A0, #A259FF)">TF</div>
+          <div class="tc-avatar" style="background:linear-gradient(135deg,#0A1628,#F59E0B)">TF</div>
           <div>
             <div class="tc-name">Tom Fischer</div>
             <div class="tc-role">CISO, NordBank Group</div>
@@ -424,12 +428,12 @@
 </section>
 
 <!-- ============ PRICING ============ -->
-<section id="pricing" class="section-pad" style="background: var(--bg-surface);">
+<section id="pricing" class="section-pad">
   <div class="container">
-    <div class="section-header reveal">
-      <div class="badge">Transparent Pricing</div>
-      <h2>Simple, <span class="gradient-text">Honest Pricing</span></h2>
-      <p>No hidden fees, no surprises. Pick the plan that fits your project — or talk to us for a custom quote.</p>
+    <div class="section-header center reveal">
+      <div class="section-label">Transparent Pricing</div>
+      <h2 class="section-title">Simple, <span class="highlight">Honest Pricing</span></h2>
+      <p class="section-desc">No hidden fees, no surprises. Pick the plan that fits your project — or talk to us for a custom quote.</p>
     </div>
     <div class="pricing-grid">
 
@@ -441,6 +445,7 @@
           <div class="pricing-amount"><sup>$</sup>2,999</div>
           <div class="pricing-period">one-time project</div>
         </div>
+        <div class="pricing-divider"></div>
         <ul class="pricing-features">
           <li>Up to 8 pages / screens</li>
           <li>Responsive web or mobile app</li>
@@ -450,7 +455,7 @@
           <li class="disabled">Custom backend / API</li>
           <li class="disabled">AI/ML features</li>
         </ul>
-        <a href="#contact" class="btn btn-ghost form-submit" id="pricing-starter-btn">Get Started</a>
+        <a href="#contact" class="btn btn-outline form-submit" id="pricing-starter-btn" style="width:100%;justify-content:center;">Get Started →</a>
       </div>
 
       <div class="pricing-card featured reveal reveal-delay-2" id="pricing-growth">
@@ -461,16 +466,17 @@
           <div class="pricing-amount"><sup>$</sup>8,999</div>
           <div class="pricing-period">one-time project</div>
         </div>
+        <div class="pricing-divider"></div>
         <ul class="pricing-features">
           <li>Unlimited pages / screens</li>
           <li>Full-stack web + mobile app</li>
           <li>Premium UI/UX + prototype</li>
-          <li>Custom REST API & backend</li>
+          <li>Custom REST API &amp; backend</li>
           <li>Up to 5 integrations</li>
           <li>3 months post-launch support</li>
           <li class="disabled">AI/ML features</li>
         </ul>
-        <a href="#contact" class="btn btn-primary form-submit" id="pricing-growth-btn"><span>Get Started</span></a>
+        <a href="#contact" class="btn btn-amber form-submit" id="pricing-growth-btn" style="width:100%;justify-content:center;">Get Started →</a>
       </div>
 
       <div class="pricing-card reveal reveal-delay-3" id="pricing-enterprise">
@@ -478,19 +484,20 @@
         <h3>Unlimited</h3>
         <p>For enterprises demanding the absolute best — custom everything.</p>
         <div class="pricing-price">
-          <div class="pricing-amount" style="font-size:36px; display:flex; align-items:center;">Custom</div>
+          <div class="pricing-amount" style="font-size:38px; line-height:1.2;">Custom</div>
           <div class="pricing-period">tailored quote</div>
         </div>
+        <div class="pricing-divider"></div>
         <ul class="pricing-features">
           <li>Everything in Professional</li>
           <li>AI/ML custom models</li>
-          <li>Cloud architecture & DevOps</li>
+          <li>Cloud architecture &amp; DevOps</li>
           <li>Cybersecurity assessment</li>
           <li>Dedicated project team</li>
           <li>SLA-backed 12-month support</li>
           <li>On-site consulting available</li>
         </ul>
-        <a href="#contact" class="btn btn-ghost form-submit" id="pricing-enterprise-btn">Talk to Sales</a>
+        <a href="#contact" class="btn btn-outline form-submit" id="pricing-enterprise-btn" style="width:100%;justify-content:center;">Talk to Sales →</a>
       </div>
 
     </div>
@@ -500,12 +507,14 @@
 <!-- ============ CTA BANNER ============ -->
 <section id="cta-banner">
   <div class="container">
-    <div class="reveal">
-      <h2>Ready to Build Something <span class="gradient-text">Extraordinary?</span></h2>
-      <p>Let's talk about your project. No pressure, no commitment — just a conversation about your vision.</p>
+    <div class="cta-inner reveal">
+      <div class="cta-text">
+        <h2>Ready to Build Something <span style="color:var(--amber)">Extraordinary?</span></h2>
+        <p>No pressure, no commitment — just a conversation about your vision.</p>
+      </div>
       <div class="cta-btns">
-        <a href="#contact" class="btn btn-primary" id="cta-banner-btn"><span>Book a Free Discovery Call</span> <span>→</span></a>
-        <a href="mailto:hello@nexasoft.io" class="btn btn-ghost" id="cta-email-btn">hello@nexasoft.io</a>
+        <a href="#contact" class="btn btn-primary" id="cta-banner-btn">Book a Free Call <span class="arrow">→</span></a>
+        <a href="mailto:hello@nexasoft.io" class="btn btn-outline" id="cta-email-btn">hello@nexasoft.io</a>
       </div>
     </div>
   </div>
@@ -516,9 +525,9 @@
   <div class="container">
     <div class="contact-container">
       <div class="contact-info reveal">
-        <div class="badge">Get in Touch</div>
-        <h2>Let's Start a <span class="gradient-text">Conversation</span></h2>
-        <p>Whether you have a detailed brief or just a raw idea, we're here to help you explore what's possible. Fill out the form and we'll respond within 24 hours.</p>
+        <div class="section-label">Get in Touch</div>
+        <h2>Let's Start a <span style="color:var(--amber)">Conversation</span></h2>
+        <p>Whether you have a detailed brief or just a raw idea, we're here to help you explore what's possible. We'll respond within 24 hours.</p>
         <div class="contact-links">
           <a href="mailto:hello@nexasoft.io" class="contact-link" id="contact-email">
             <div class="contact-link-icon">📧</div>
@@ -538,7 +547,7 @@
             <div class="contact-link-icon">📍</div>
             <div>
               <div class="contact-link-label">Our Office</div>
-              <div class="contact-link-value">San Francisco, CA & Remote</div>
+              <div class="contact-link-value">San Francisco, CA &amp; Remote</div>
             </div>
           </a>
         </div>
@@ -565,7 +574,7 @@
             <option value="">Select a service...</option>
             <option>Web Development</option>
             <option>Mobile App Development</option>
-            <option>AI & Machine Learning</option>
+            <option>AI &amp; Machine Learning</option>
             <option>Cloud Solutions</option>
             <option>UI/UX Design</option>
             <option>Cybersecurity</option>
@@ -587,9 +596,9 @@
         </div>
         <div class="form-group">
           <label for="form-message">Tell Us About Your Project</label>
-          <textarea id="form-message" placeholder="Describe your project, goals, and any technical requirements you have in mind..." required></textarea>
+          <textarea id="form-message" placeholder="Describe your project, goals, and any technical requirements..." required></textarea>
         </div>
-        <button type="submit" class="btn btn-primary form-submit" id="form-submit-btn"><span>Send Message</span> <span>→</span></button>
+        <button type="submit" class="btn btn-amber form-submit" id="form-submit-btn"><span>Send Message</span> <span class="arrow">→</span></button>
       </form>
     </div>
   </div>
@@ -600,9 +609,9 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="#hero" class="nav-logo" style="text-decoration:none">
-          <img src="logo.png" alt="NexaSoft" style="height:32px; border-radius:6px;"/>
-          <span class="nav-logo-text">Nexa<span>Soft</span></span>
+        <a href="#hero" class="footer-logo-text">
+          <img src="logo.png" alt="NexaSoft"/>
+          Nexa<span>Soft</span>
         </a>
         <p>We build world-class software that helps businesses grow, scale, and succeed in the digital age. Your vision. Our expertise.</p>
         <div class="footer-social">
@@ -617,7 +626,7 @@
         <ul>
           <li><a href="#services">Web Development</a></li>
           <li><a href="#services">Mobile Apps</a></li>
-          <li><a href="#services">AI & ML</a></li>
+          <li><a href="#services">AI &amp; ML</a></li>
           <li><a href="#services">Cloud Solutions</a></li>
           <li><a href="#services">UI/UX Design</a></li>
           <li><a href="#services">Cybersecurity</a></li>
@@ -647,7 +656,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 NexaSoft Inc. All rights reserved. Built with ❤️ and lots of ☕</p>
+      <p>© 2026 NexaSoft Inc. All rights reserved. Built with care and lots of ☕</p>
       <div class="footer-bottom-links">
         <a href="#">Privacy</a>
         <a href="#">Terms</a>
@@ -657,19 +666,12 @@
   </div>
 </footer>
 
-<!-- Toast notification -->
-<div id="toast" style="
-  position:fixed; bottom:32px; right:32px; z-index:9999;
-  background: linear-gradient(135deg, #22D3A0, #4F8EF7);
-  color:#fff; padding:16px 24px; border-radius:14px; font-size:15px;
-  font-weight:600; box-shadow:0 8px 32px rgba(0,0,0,0.4);
-  transform:translateY(100px); opacity:0; transition:all 0.4s cubic-bezier(0.4,0,0.2,1);
-  display:flex; align-items:center; gap:10px; max-width:320px;
-" id="toast-el">
-  <span>✅</span>
+<!-- Toast Notification -->
+<div id="toast-el">
+  <span>✓</span>
   <div>
-    <div style="font-size:15px;font-weight:700;">Message Sent!</div>
-    <div style="font-size:13px;opacity:0.9;">We'll get back to you within 24 hours.</div>
+    <div style="font-size:14px;font-weight:700;color:#fff;">Message Sent!</div>
+    <div style="font-size:12px;color:rgba(255,255,255,0.6);margin-top:2px;">We'll get back to you within 24 hours.</div>
   </div>
 </div>
 
