@@ -175,7 +175,8 @@ h2.section-title .hl{background:linear-gradient(135deg,var(--amber) 0%,#D97706 1
 .service-card::after{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--amber),var(--teal));transform:scaleX(0);transform-origin:left;transition:transform .38s var(--ease);}
 .service-card:hover{border-color:var(--border-dark);transform:translateY(-5px);box-shadow:var(--shadow-lg);}
 .service-card:hover::after{transform:scaleX(1);}
-.service-icon{width:52px;height:52px;border-radius:var(--r-sm);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:20px;background:var(--bg-muted);border:1px solid var(--border);transition:var(--t-base);}
+.service-icon{width:52px;height:52px;border-radius:var(--r-sm);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:20px;background:var(--bg-muted);border:1px solid var(--border);transition:var(--t-base);color:var(--navy-mid);}
+.service-icon svg{flex-shrink:0;pointer-events:none;}
 .service-card.featured-svc .service-icon{width:60px;height:60px;font-size:28px;}
 .service-card:hover .service-icon{background:var(--amber-pale);border-color:var(--border-amber);transform:scale(1.1) rotate(-4deg);}
 .service-card h3{font-size:18px;font-weight:700;color:var(--navy);margin-bottom:10px;}
